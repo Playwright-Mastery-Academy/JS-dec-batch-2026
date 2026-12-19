@@ -19,20 +19,21 @@
 
 // [10, 30]
 
-// const obj = {
-//     name: "playwright",
-//     age: 7,
-//     isPopular: true,
-//     country: "USA"
-// }
+const obj = {
+    name: "playwright",
+    age: 7,
+    isPopular: true,
+    country: "USA"
+}
 
 // console.log(obj.name);
 
 // console.log(obj["name"]);
 
-// for(const val in obj) {
-//     console.log(obj[val])
-// }
+for(const val in obj) {
+    console.log(val)
+    console.log(obj[val])
+}
 
 // for(const value of Object.keys(obj)) {
 //     console.log(value)
@@ -47,17 +48,19 @@
 // }
 
 
-const obj = {
-    name: "playwright",
-    age: 7,
-    isPopular: true,
-    country: "USA"
-}
+// const obj = {
+//     name: "playwright",
+//     age: 7,
+//     isPopular: true,
+//     country: "USA"
+// }
 
-const objOne = {
-    company: "microsoft"
-}
+// const objOne = {
+//     company: "microsoft"
+// }
 
-const res = Object.assign(obj, objOne)
+// const res = Object.assign(obj, objOne)
 
-console.log(res);
+// console.log(res);
+
+// 8610014943
